@@ -35,15 +35,6 @@
   
 ---
 
-## 📈 Estatísticas
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lucascavalieri&show_icons=true&theme=dracula" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucascavalieri&layout=compact&theme=dracula" />
-</div>
-
----
-
 <div align="center">
   <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="150" alt="coding cat gif">
 </div>
