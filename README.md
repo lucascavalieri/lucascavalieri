@@ -1,6 +1,6 @@
 <h1 align="center">👋 Olá, eu sou o Lucas Cavalieri!</h1>
 
-<p align="center">🚀 Desenvolvedor Full stack apaixonado por código e café ☕</p>
+<p align="center">🚀 Desenvolvedor Full-Stack</p>
 
 ---
 
